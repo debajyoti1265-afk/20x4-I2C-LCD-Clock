@@ -1,3 +1,9 @@
+//connect VCC Pin of 20x4 I2C LCD to Lo-Ra ESP32 V2 to 5V
+//connect GND Pin of 20x4 I2C LCD to Lo-Ra ESP32 V2 to 5V
+//connect SDA Pin of 20x4 I2C LCD to Lo-Ra ESP32 Pin 21
+//connect SCL Pin of 20x4 I2C LCD to Lo-Ra ESP32 Pin 22
+
+
 #include <Wire.h> 
 #include <LiquidCrystal_I2C.h>
 #include <WiFi.h>
